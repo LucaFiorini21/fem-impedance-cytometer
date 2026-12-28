@@ -1,0 +1,26 @@
+coplanare     centri elettrodi (y): [35 75 115] um
+affacciato_c  centri elettrodi (y): [55 95 55 95] um
+affacciato_d  centri elettrodi (y): [55 95 55 95] um
+Demo coplanare     r = 5 um, y = 55 um, h = 15 um: vuoto I_1 = 21.66 uA, I_2 = 21.74 uA; con particella I_diff = 541.1 nA (raw 626.6, ghost 85.49); 24951 elementi, 7.4 s
+Demo affacciato_c  r = 5 um, y = 55 um, h = 15 um: vuoto I_1 = 37.78 uA, I_2 = 37.72 uA; con particella I_diff = 1126 nA (raw 1064, ghost -62.37); 35912 elementi, 8.3 s
+Demo affacciato_d  r = 5 um, y = 55 um, h = 15 um: vuoto I_1 = 44.17 uA, I_2 = 44.19 uA; con particella I_diff = 1124 nA (raw 1147, ghost 23.67); 35912 elementi, 8.0 s
+Risultati caricati da risultati_es8.mat
+
+ config        r[um] h[um]  max I_diff[nA]  min I_diff[nA]  y_max  y_min  I_vuoto[uA]  max|ghost|[nA]
+ coplanare         3    15           111.6          -111.5     55     95        21.73           182.4
+ coplanare         5    10            1012           -1015     55     95         21.7           96.86
+ coplanare         5    15           541.1          -541.2     55     95         21.7           93.94
+ coplanare         5    20           362.4          -362.4     55     95        21.69           95.25
+ coplanare         7    15            1571           -1571     55     95        21.65           51.58
+ affacciato_c      5    10            1378           -1380     60     90        37.77           260.1
+ affacciato_c      5    15            1126           -1126     55     95        37.77           82.11
+ affacciato_c      5    20            1034           -1036     50    100        37.78           120.7
+ affacciato_d      5    10            1412           -1034     65    100        44.14           166.8
+ affacciato_d      5    15            1124           -1123     55     95        44.13           164.8
+ affacciato_d      5    20            1032           -1412     50     85        44.14           189.3
+
+Coplanare: rapporti di ampiezza rispetto a r = 3: misurati [1 4.85 14.1], attesi (r/3)^3 = [1 4.63 12.7]
+coplanare     ampiezza(h=10)/ampiezza(h=20) = 2.80
+affacciato_c  ampiezza(h=10)/ampiezza(h=20) = 1.33
+affacciato_d  ampiezza(h=10)/ampiezza(h=20) = 1.00
+FINE_ES8
